@@ -34,7 +34,7 @@ Site elegante e responsivo desenvolvido para apresentar os serviços da clínica
 ## 📱 Contato
 
 - **WhatsApp**: +55 91 98560-6473
-- **Instagram**: [@renataesteticacorporal](https://instagram.com/renataesteticacorporal)
+- **Instagram**: [@dra.paulatavaresbio](https://instagram.com/dra.paulatavaresbio)
 - **Localização**: Belém-PA
 
 ## 📂 Estrutura do Projeto
